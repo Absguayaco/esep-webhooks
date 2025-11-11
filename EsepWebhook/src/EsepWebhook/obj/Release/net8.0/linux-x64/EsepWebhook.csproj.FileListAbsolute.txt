@@ -15,3 +15,5 @@ C:\Users\absgu\OneDrive\Documents\esep-webhooks\EsepWebhook\src\EsepWebhook\obj\
 C:\Users\absgu\OneDrive\Documents\esep-webhooks\EsepWebhook\src\EsepWebhook\obj\Release\net8.0\linux-x64\EsepWebhook.pdb
 C:\Users\absgu\OneDrive\Documents\esep-webhooks\EsepWebhook\src\EsepWebhook\obj\Release\net8.0\linux-x64\EsepWebhook.genruntimeconfig.cache
 C:\Users\absgu\OneDrive\Documents\esep-webhooks\EsepWebhook\src\EsepWebhook\obj\Release\net8.0\linux-x64\ref\EsepWebhook.dll
+C:\Users\absgu\OneDrive\documents\esep-webhooks\EsepWebhook\src\EsepWebHook\bin\Release\net8.0\linux-x64\Newtonsoft.Json.dll
+C:\Users\absgu\OneDrive\documents\esep-webhooks\EsepWebhook\src\EsepWebHook\obj\Release\net8.0\linux-x64\EsepWebhook.sourcelink.json

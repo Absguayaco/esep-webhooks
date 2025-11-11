@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\absgu\\OneDrive\\Documents\\esep-webhooks\\EsepWebhook\\src\\EsepWebhook\\EsepWebhook.csproj": {}
+    "C:\\Users\\absgu\\OneDrive\\documents\\esep-webhooks\\EsepWebhook\\src\\EsepWebHook\\EsepWebhook.csproj": {}
   },
   "projects": {
-    "C:\\Users\\absgu\\OneDrive\\Documents\\esep-webhooks\\EsepWebhook\\src\\EsepWebhook\\EsepWebhook.csproj": {
+    "C:\\Users\\absgu\\OneDrive\\documents\\esep-webhooks\\EsepWebhook\\src\\EsepWebHook\\EsepWebhook.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\absgu\\OneDrive\\Documents\\esep-webhooks\\EsepWebhook\\src\\EsepWebhook\\EsepWebhook.csproj",
+        "projectUniqueName": "C:\\Users\\absgu\\OneDrive\\documents\\esep-webhooks\\EsepWebhook\\src\\EsepWebHook\\EsepWebhook.csproj",
         "projectName": "EsepWebhook",
-        "projectPath": "C:\\Users\\absgu\\OneDrive\\Documents\\esep-webhooks\\EsepWebhook\\src\\EsepWebhook\\EsepWebhook.csproj",
+        "projectPath": "C:\\Users\\absgu\\OneDrive\\documents\\esep-webhooks\\EsepWebhook\\src\\EsepWebHook\\EsepWebhook.csproj",
         "packagesPath": "C:\\Users\\absgu\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\absgu\\OneDrive\\Documents\\esep-webhooks\\EsepWebhook\\src\\EsepWebhook\\obj\\",
+        "outputPath": "C:\\Users\\absgu\\OneDrive\\documents\\esep-webhooks\\EsepWebhook\\src\\EsepWebHook\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -58,6 +58,10 @@
             "Amazon.Lambda.Serialization.SystemTextJson": {
               "target": "Package",
               "version": "[2.4.4, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.4, )"
             }
           },
           "imports": [
